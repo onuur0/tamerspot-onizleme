@@ -1,0 +1,7 @@
+:HL["/_next/static/chunks/3tf-e9cgylnj1.css","style"]
+:HL["https://fonts.googleapis.com/css2?family=Mulish:wght@400;500;600&family=Instrument+Sans:wght@400;500;600&display=swap","style"]
+:HL["https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=block","style"]
+3:[["children",{"s":"__PAGE__","h":160}]]
+2:[["children",{"s":{"n":"slug","t":"d","k":"duvar-saati-dekor-seti","s":[]},"h":131168,"c":"$Q3"}]]
+1:[["children",{"s":"ilan","h":262240,"c":"$Q2"}]]
+0:{"b":"q4sCzQ1FY8hiv0CX5Hr1k","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}
